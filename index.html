@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Jungsu Kim’s research in human motion at Yonsei University. Publications, dance capture systems, and the motion capture studio.">
+<title>Jungsu Kim | Yonsei University</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="page" id="top"><header class="top"><a href="#top">Jungsu Kim</a>
+<nav aria-label="On this page"><a href="#research">Research</a><a href="#news">News</a><a href="#studio">Studio</a><a href="#publications">Publications</a></nav></header>
+<main><div class="bio"><div class="bio-photo"><img src="assets/portrait.png" width="150" height="150" alt="Jungsu Kim"></div>
+<div class="bio-text"><h1>Jungsu Kim</h1>
+<p>I work on multimodal learning and 3D human motion generation, with a growing interest in physical AI and embodied AI. I’m a Ph.D. student in Artificial Intelligence at Yonsei University, advised by Prof. Sanghoon Lee in the Multi-Dimensional Insight Lab. I’m also a visiting researcher at Monash University.</p>
+<div class="contact-row">Contact: <button class="email-copy" type="button" title="Copy email address" aria-label="Copy email address integer@yonsei.ac.kr"><span>integer@yonsei.ac.kr</span><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor"><rect x="5" y="5" width="9" height="9" rx="1.5"/><path d="M10.5 3V2.5A1 1 0 0 0 9.5 1.5h-7a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1H3"/></svg></button> <span class="copy-status" role="status"></span></div>
+<nav class="bio-links" aria-label="Profile links"><a href="Jungsu_Kim_Resume.pdf" target="_blank" rel="noopener">Resume</a><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/jungsu-kim-6b7218222/">LinkedIn</a></nav></div></div>
+<section id="research"><h2>Research</h2>
+<p>My research spans multiview motion capture, music-conditioned dance generation, and 3D motion retargeting. I study how music shapes a dancer’s timing and movement, and how vision-language models can identify the body-part relationships that preserve a gesture’s meaning when it is transferred to an avatar with different proportions. I’m currently collaborating with researchers at Monash University on human motion generation and understanding.</p>
+<a class="overview" href="assets/research-overview.webp" aria-label="Open the full-size research overview"><img src="assets/research-overview.webp" width="1261" height="462" alt="Research overview connecting the motion capture studio, motion generation and understanding, and full-body pose estimation with ETRI."></a></section>
+<section id="news"><h2>News</h2>
+<ul class="news-list">
+<li><div><span class="news-date">Sep–Dec 2026</span><p>I joined Monash University in Melbourne as a visiting researcher.</p></div><a href="assets/monash-visit.webp" aria-label="Open the Monash research visit photo"><img loading="lazy" src="assets/monash-visit.webp" alt="Group photo during the 2026 Monash research visit"></a></li>
+<li><div><span class="news-date">Sep 2026</span><p>I presented <a href="https://doi.org/10.1007/978-3-032-37520-9_7">HiChor</a> at ECCV 2026 in Malmö.</p></div><a href="assets/hichor-figure-1.webp"><img loading="lazy" src="assets/hichor-figure-1.webp" alt="HiChor, Figure 1"></a></li>
+<li><div><span class="news-date">Oct 2025</span><p>I demonstrated <a href="https://doi.org/10.1145/3746027.3754480">Permission to Dance</a> at ACM Multimedia 2025 in Dublin.</p></div><a href="assets/permission-figure-1.webp"><img loading="lazy" src="assets/permission-figure-1.webp" alt="Permission to Dance, Figure 1"></a></li>
+</ul></section>
+<section id="studio"><h2>Building the Motion Capture Studio</h2><p>I was part of the team that set up the motion capture studio, and I now lead its maintenance. I integrated OptiTrack with synchronized multiview RGB cameras so we can record a dancer’s 3D motion and video of the same performance.</p>
+<div class="studio-grid"><figure><a href="assets/motion-session.webp"><img loading="lazy" src="assets/motion-session.webp" alt="Participant wearing a marker suit during a motion capture session"></a><figcaption><strong>Motion and interaction</strong>OptiTrack records movement at up to 360 fps. Twelve synchronized RGB cameras capture the same performance from multiple viewpoints.</figcaption></figure>
+<figure><a href="assets/smpl-fitting.webp"><img class="fitting" loading="lazy" src="assets/smpl-fitting.webp" alt="Four RGB views, SMPL pose estimates for each view, and the fused body pose"></a><figcaption><strong>Multiview SMPL fitting</strong>We estimate the body pose in each of four RGB views and fuse the estimates into a single SMPL pose.</figcaption></figure></div></section>
+<section id="publications"><h2>Publications</h2><article class="paper">
+    <a class="thumb" href="assets/hichor-figure-1.webp" aria-label="View HiChor, Figure 1"><img loading="lazy" src="assets/hichor-figure-1.webp" alt="HiChor, Figure 1"></a>
+    <div><h3><a href="https://doi.org/10.1007/978-3-032-37520-9_7">HiChor: Hierarchical Choreography Generation from Pop Music with Choreographic Primitives</a></h3>
+    <p class="authors"><strong>Jungsu Kim</strong>, Jungwoo Huh, Jeongwook Choi, Wen-Huang Cheng, Jian-Yu Jiang-Lin, Weisi Lin, Sanghoon Lee</p><p class="venue">ECCV 2026</p>
+    <p class="summary">HiChor generates 3D choreography from pop music, using musical beats and energy to guide when dancers accent a movement and how intensely they move.</p></div></article>
+<article class="paper">
+    <a class="thumb" href="assets/permission-figure-1.webp" aria-label="View Permission to Dance, Figure 1"><img loading="lazy" src="assets/permission-figure-1.webp" alt="Permission to Dance, Figure 1"></a>
+    <div><h3><a href="https://doi.org/10.1145/3746027.3754480">Permission to Dance: An End-to-End Dance Enhancement System from Dance Capture to Analysis</a></h3>
+    <p class="authors"><strong>Jungsu Kim</strong>, Jungwoo Huh, Yeseung Park, Seongjean Kim, Jeongwook Choi, Sanghoon Lee</p><p class="venue">ACM Multimedia 2025 · Demo and Video Track</p>
+    <p class="summary">A dancer can compare a captured performance with an enhanced version and receive written feedback for the next rehearsal.</p></div></article>
+<article class="paper">
+    <a class="thumb" href="assets/mbti-figure-1.webp" aria-label="View MBTI, Figure 1"><img loading="lazy" src="assets/mbti-figure-1.webp" alt="MBTI, Figure 1"></a>
+    <div><h3><a href="https://openaccess.thecvf.com/content/ICCV2025/html/Huh_MBTI_Masked_Blending_Transformers_with_Implicit_Positional_Encoding_for_Frame-rate_ICCV_2025_paper.html">MBTI: Masked Blending Transformers with Implicit Positional Encoding for Frame-rate Agnostic Motion Estimation</a></h3>
+    <p class="authors">Jungwoo Huh, Yeseung Park, Seongjean Kim, <strong>Jungsu Kim</strong>, Sanghoon Lee</p><p class="venue">ICCV 2025</p>
+    <p class="summary">A motion estimator uses absolute time to recover consistent 3D poses from videos sampled at different frame rates.</p></div></article>
+<article class="paper">
+    <a class="thumb" href="assets/sdas-figure-1.webp" aria-label="View SDAS, Figure 1"><img loading="lazy" src="assets/sdas-figure-1.webp" alt="SDAS, Figure 1"></a>
+    <div><h3><a href="https://doi.org/10.1609/aaai.v39i28.35365">SDAS: Semantic Data Acquisition System for Minimizing Redundancy and Maximizing Diversity</a></h3>
+    <p class="authors">Yeseung Park, Hyunse Yoon, Jungwoo Huh, <strong>Jungsu Kim</strong>, Jeongwook Choi, Sanghoon Lee</p><p class="venue">AAAI 2025 · Demonstration Track · <a href="https://youtu.be/vqW0uMDnZTw" aria-label="SDAS video">Video</a></p>
+    <p class="summary">During a capture session, SDAS retrieves the closest recorded motion so researchers can see which movements are already represented in their dataset.</p></div></article>
+<article class="paper">
+    <a class="thumb" href="assets/dancemimic-figure-1.webp" aria-label="View DanceMimic, Figure 1"><img loading="lazy" src="assets/dancemimic-figure-1.webp" alt="DanceMimic, Figure 1"></a>
+    <div><h3><a href="https://doi.org/10.1145/3664647.3684991">DanceMimic: Awaken Your Dancing Instinct through a Real-time Dance Imitation Capture System</a></h3>
+    <p class="authors">Seongjean Kim, Jungwoo Huh, Yeseung Park, <strong>Jungsu Kim</strong>, Sanghoon Lee</p><p class="venue">ACM Multimedia 2024 · Demo and Video Track · Best Demo Award · <a href="https://youtu.be/7nL9YPPRj-4" aria-label="DanceMimic video">Video</a></p>
+    <p class="summary">Dancers can imitate a routine, compare their captured movement with the reference, and replay the performance on a 3D character.</p></div></article>
+<details><summary>Additional publications</summary><ul><li><a href="https://doi.org/10.1109/ICCE63647.2025.10929883">BioMAS: A Wear-Free Biomechanical Motion Assessor for Physical Self-Training</a><br>Jungwoo Huh, Yeseung Park, Seongjean Kim, <strong>Jungsu Kim</strong>, Wen-Huang Cheng, Sanghoon Lee<br><em>IEEE ICCE 2025</em></li><li><a href="https://www.ijcai.org/proceedings/2024/1027">AVIN-Chat: An Audio-Visual Interactive Chatbot System with Emotional State Tuning</a><br>Chanhyuk Park, Jungbin Cho, Junwan Kim, Seongmin Lee, <strong>Jungsu Kim</strong>, Sanghoon Lee<br><em>IJCAI 2024 · Demonstrations</em></li><li><a href="https://doi.org/10.1109/MMSP59012.2023.10337645">Video-Based Stabilized 3D Face Alignment Using Temporal Multi-Discrimination</a><br>Seongmin Lee, Hyunse Yoon, Jiwoo Kang, <strong>Jungsu Kim</strong>, Jiwan Son, Jungwoo Huh, Sanghoon Lee<br><em>IEEE MMSP 2023</em></li></ul></details></section>
+</main>
+<footer><span>Layout adapted from <a href="https://jonbarron.info/">Jon Barron</a></span></footer></div><script src="contact.js"></script></body></html>
